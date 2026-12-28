@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waleed Yasir Abbasi — Computer Vision &amp; AI Engineer</title>
+  <meta name="description" content="Computer Vision & AI Engineer building real-time video security, surveillance (incl. FBR Pakistan deployments), ONNX/CUDA edge inference, and 3D medical imaging systems." />
+  <meta property="og:title" content="Waleed Yasir Abbasi — Computer Vision & AI Engineer Portfolio" />
+  <meta property="og:description" content="Production AI security & vision systems (enterprise & government deployments incl. FBR Pakistan): Multi-Camera Re-ID (39→0 merges, 120 FPS), ONNX SDK (40% speedup), Live RTSP DINOv2, and 3D NSCLC Medical AI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://waleediqra193-rgb.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">WYA</span>
+        <span class="brand-name">Waleed Yasir Abbasi</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Case Studies</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Tech Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle theme" aria-label="Toggle theme">☀</button>
+        <a class="btn btn-secondary btn-sm nav-hide-mobile" href="assets/Waleed_Yasir_Abbasi_AI_Portfolio.pdf" download>Portfolio PDF</a>
+        <a class="btn btn-primary btn-sm" href="assets/Waleed_Yasir_Abbasi_Professional_CV.pdf" download>CV PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Computer Vision &amp; AI Engineer · Islamabad, Pakistan
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <h1>Waleed Yasir Abbasi</h1>
+            <p class="hero-role">Computer Vision &amp; AI Engineer · Real-Time Video Security · ONNX / CUDA · 3D Medical AI</p>
+            <p class="hero-summary">
+              Computer Vision and AI Engineer building real-time video security, surveillance, and 3D medical imaging systems in Python and PyTorch. Currently developing production AI security solutions at <strong>Clickmaster</strong> for enterprise and government deployments—including <strong>FBR Pakistan</strong>—covering multi-camera person tracking, live RTSP traffic monitoring, and fast ONNX model deployment.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">Explore Case Studies ↓</a>
+              <a class="btn btn-secondary" href="assets/Waleed_Yasir_Abbasi_Professional_CV.pdf" target="_blank" rel="noopener">CV (PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/Waleed_Yasir_Abbasi_AI_Portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF ↗</a>
+              <a class="btn btn-ghost" href="https://github.com/waleediqra193-rgb" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="btn btn-ghost" href="https://linkedin.com/in/waleed-yasir" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-email>Copy Email</button>
+            </div>
+
+            <div class="hero-meta-row">
+              <span>✉ waleedabbasi193@gmail.com</span>
+              <span>☎ +92-343-2506669</span>
+              <span>★ AZ-104 Certified · IELTS 7.0 (C1)</span>
+            </div>
+            <div class="print-only" style="margin-top:6px;font-family:var(--font-mono);font-size:9px;color:#0369a1;">
+              Portfolio: https://waleediqra193-rgb.github.io &nbsp;·&nbsp; GitHub: github.com/waleediqra193-rgb &nbsp;·&nbsp; LinkedIn: linkedin.com/in/waleed-yasir
+            </div>
+          </div>
+
+          <aside class="hero-focus-card" aria-label="Core Engineering Strengths">
+            <h2>Engineering Focus</h2>
+            <ul class="focus-list">
+              <li>
+                <strong>Multi-Camera RTSP &amp; Re-ID Systems</strong>
+                <span>NVDEC ingestion, YOLO26x + ByteTrack, TransReID-SSL ViT, invariant regression gates.</span>
+              </li>
+              <li>
+                <strong>Edge Optimization &amp; Inference Parity</strong>
+                <span>ONNX Runtime (4.77×10⁻⁷ diff), async CUDA streams, TensorRT FP16, FastAPI on 4 GB GPUs.</span>
+              </li>
+              <li>
+                <strong>3D Volumetric AI &amp; Forensic Auditing</strong>
+                <span>DICOM/NIfTI, Docker nnU-Net, Dual-Stream 3D ResNet-18, strict fold-isolated leakage audits.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- KPI Impact Strip -->
+        <div class="kpi-strip" aria-label="Verified Engineering Metrics">
+          <div class="kpi-tile">
+            <div class="kpi-value">39 → 0</div>
+            <div class="kpi-label">Cross-Cam ID Merges</div>
+            <div class="kpi-sub">120.15 FPS (2.3×) · 8.7 ms/crop</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-value">0.915</div>
+            <div class="kpi-label">Visual-Kinematic AUC</div>
+            <div class="kpi-sub">4.77×10⁻⁷ ONNX diff · 1.42× speedup</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-value">0.811</div>
+            <div class="kpi-label">3D Survival C-Index</div>
+            <div class="kpi-sub">Dual-Stream r3d_18 · +0.022 5 mm ring</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-value">238,840</div>
+            <div class="kpi-label">Audited Traffic Crops</div>
+            <div class="kpi-sub">93,090 scenes · 0% split leakage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Case Studies -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Selected Engineering Work</div>
+            <h2 class="section-title">Featured Computer Vision &amp; AI Case Studies</h2>
+            <p class="section-subtitle">
+              Production Clickmaster systems are presented as NDA-safe architecture &amp; benchmark studies; academic and open-source systems link directly to public GitHub repositories.
+            </p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all">All (6)</button>
+            <button class="filter-btn" type="button" data-filter="cv">Production CV</button>
+            <button class="filter-btn" type="button" data-filter="medical">3D Medical AI</button>
+            <button class="filter-btn" type="button" data-filter="mlops">MLOps &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- 1. Multi-Camera Person Re-ID -->
+          <article class="case-card" data-id="reid" data-category="cv mlops">
+            <div class="card-top">
+              <span class="badge badge-nda">NDA-Safe Case Study · Clickmaster</span>
+              <span class="badge badge-cat">Production CV</span>
+            </div>
+            <h3 class="card-title">Multi-Camera Security Tracking &amp; Person Re-Identification</h3>
+            <p class="card-org">Clickmaster (Enterprise &amp; Gov. incl. FBR Pakistan) · PyTorch · YOLO26 · TransReID-SSL · ByteTrack</p>
+            <p class="card-desc">
+              Eliminated all <strong>39 false cross-room identity merges</strong> on a 4-camera office replay benchmark by replacing OSNet-x1.0 with a self-supervised <strong>TransReID-SSL ViT-S/16</strong> embedder, geometric Co-Existence Veto, per-camera EMA galleries, and a 14-test invariant regression suite—scaling from GTX 1650 to 50+ RTSP streams on multi-L4 GPUs.
+            </p>
+
+            <div class="diagram-box" aria-label="Multi-Camera Re-ID Architecture Diagram">
+              <svg viewBox="0 0 640 164" xmlns="http://www.w3.org/2000/svg" role="img">
+                <defs>
+                  <marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-arrow)" />
+                  </marker>
+                </defs>
+                <!-- Nodes -->
+                <rect x="10" y="34" width="112" height="72" rx="9" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="66" y="61" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">RTSP / NVDEC</text>
+                <text x="66" y="79" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">1–50+ Streams</text>
+                <text x="66" y="94" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Latest-Packet Ring</text>
+
+                <rect x="144" y="34" width="122" height="72" rx="9" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="205" y="61" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Dual YOLO26x</text>
+                <text x="205" y="79" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">Det + Pose + ByteTrack</text>
+                <text x="205" y="94" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Motion State Gating</text>
+
+                <rect x="288" y="20" width="174" height="100" rx="9" fill="var(--svg-node-accent)" stroke="var(--svg-stroke-accent)" stroke-width="1.6" />
+                <text x="375" y="45" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">TransReID-SSL ViT</text>
+                <text x="375" y="63" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">8.7 ms/crop · Margin +0.207</text>
+                <text x="375" y="81" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="9.2">Co-Existence Veto</text>
+                <text x="375" y="97" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="9.2">Per-Cam EMA + Blink Guard</text>
+                <text x="375" y="111" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="8.8">Zero Hardcoded Topology</text>
+
+                <rect x="484" y="34" width="146" height="72" rx="9" fill="var(--svg-node-green)" stroke="var(--svg-stroke-green)" stroke-width="1.5" />
+                <text x="557" y="60" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">0 / 39 Merges</text>
+                <text x="557" y="78" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">120.15 FPS (2.3×)</text>
+                <text x="557" y="94" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">14/14 Invariant Tests</text>
+
+                <!-- Arrows -->
+                <line x1="122" y1="70" x2="142" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr1)" />
+                <line x1="266" y1="70" x2="286" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr1)" />
+                <line x1="462" y1="70" x2="482" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr1)" />
+
+                <!-- Footer Bar -->
+                <text x="320" y="146" text-anchor="middle" fill="var(--svg-subtext)" font-family="JetBrains Mono, monospace" font-size="9.2">
+                  Baseline OSNet-x1.0 (−0.034 margin, 39 merges) ──▶ TransReID-SSL + 7 Safety Guards (+0.207 margin, 0 merges)
+                </text>
+              </svg>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-chip">
+                <strong>39 → 0</strong>
+                <span>Cross-Cam Merges</span>
+              </div>
+              <div class="metric-chip">
+                <strong>−0.034 → +0.207</strong>
+                <span>Cosine Margin Lift</span>
+              </div>
+              <div class="metric-chip">
+                <strong>8.7 ms · 2.3×</strong>
+                <span>120.15 FPS · 14 Tests</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">TransReID-SSL</span>
+              <span class="tag">YOLO26x-Pose</span>
+              <span class="tag">ByteTrack</span>
+              <span class="tag">NVDEC</span>
+              <span class="tag">TensorRT</span>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-modal="reid">Inspect Benchmarks &amp; Design →</button>
+              <span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);">Private Repo (NDA)</span>
+            </div>
+          </article>
+
+          <!-- 2. ScreenGuard Dual-Branch ONNX -->
+          <article class="case-card" data-id="screenguard" data-category="cv mlops">
+            <div class="card-top">
+              <span class="badge badge-nda">NDA-Safe Case Study · Clickmaster</span>
+              <span class="badge badge-cat">Edge CV &amp; ONNX</span>
+            </div>
+            <h3 class="card-title">Screen Security &amp; Activity Classification SDK (ONNX Deployment)</h3>
+            <p class="card-org">Clickmaster · ConvNeXt-Tiny · 14-D Pose · ONNX Runtime · YuNet/SFace · FastAPI</p>
+            <p class="card-desc">
+              Built a real-time 3-stage security activity detector fusing a <strong>ConvNeXt-Tiny</strong> visual backbone with <strong>14-D human-pose kinematics</strong> across 13,224 samples (<strong>0.915</strong> ROC-AUC). Converted to <strong>ONNX Runtime</strong> (<code>4.77×10⁻⁷</code> max PyTorch parity diff) for a <strong>~40% (1.42×) speed improvement</strong> on standard 4 GB GPUs inside a FastAPI + YOLO + face-tracking backend.
+            </p>
+
+            <div class="diagram-box" aria-label="ScreenGuard Dual-Branch ONNX Pipeline Diagram">
+              <svg viewBox="0 0 640 164" xmlns="http://www.w3.org/2000/svg" role="img">
+                <defs>
+                  <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-arrow)" />
+                  </marker>
+                </defs>
+                <!-- Stage 1 -->
+                <rect x="10" y="34" width="118" height="72" rx="9" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="69" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Stage 1: YOLO26x</text>
+                <text x="69" y="77" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">Device + Pose Det</text>
+                <text x="69" y="93" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Spatial Heuristics</text>
+
+                <!-- Dual Branch -->
+                <rect x="154" y="16" width="150" height="46" rx="8" fill="var(--svg-node-accent)" stroke="var(--svg-stroke-accent)" stroke-width="1.5" />
+                <text x="229" y="36" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">ConvNeXt-Tiny</text>
+                <text x="229" y="52" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">224×224 Visual Crop Branch</text>
+
+                <rect x="154" y="78" width="150" height="46" rx="8" fill="var(--svg-node-accent)" stroke="var(--svg-stroke-accent)" stroke-width="1.5" />
+                <text x="229" y="98" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">14-D Pose MLP</text>
+                <text x="229" y="114" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Kinematic Geometry Branch</text>
+
+                <!-- Fusion + ONNX -->
+                <rect x="332" y="28" width="144" height="84" rx="9" fill="var(--svg-node)" stroke="var(--svg-stroke-accent)" stroke-width="1.5" />
+                <text x="404" y="52" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Dual-Branch Fusion</text>
+                <text x="404" y="69" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">ONNX Runtime Export</text>
+                <text x="404" y="85" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="9.2">0.915 ROC-AUC</text>
+                <text x="404" y="100" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="8.8">4.77×10⁻⁷ Parity Diff</text>
+
+                <!-- Serving -->
+                <rect x="500" y="34" width="130" height="72" rx="9" fill="var(--svg-node-green)" stroke="var(--svg-stroke-green)" stroke-width="1.5" />
+                <text x="565" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">FastAPI + FaceID</text>
+                <text x="565" y="77" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">YuNet + SFace Session</text>
+                <text x="565" y="93" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="9.2">1.42× on 4 GB GPU</text>
+
+                <!-- Connectors -->
+                <path d="M 128 58 L 152 39" fill="none" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr2)" />
+                <path d="M 128 82 L 152 101" fill="none" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr2)" />
+                <path d="M 304 39 L 330 58" fill="none" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr2)" />
+                <path d="M 304 101 L 330 82" fill="none" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr2)" />
+                <line x1="476" y1="70" x2="498" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr2)" />
+
+                <text x="320" y="148" text-anchor="middle" fill="var(--svg-subtext)" font-family="JetBrains Mono, monospace" font-size="9.2">
+                  Trained on 13,224 samples · Val-F1 threshold calibration · Offline Laptop SDK + FastAPI Service
+                </text>
+              </svg>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-chip">
+                <strong>0.915 AUC</strong>
+                <span>13,224 Val Samples</span>
+              </div>
+              <div class="metric-chip">
+                <strong>4.77×10⁻⁷</strong>
+                <span>ONNX vs. PyTorch Diff</span>
+              </div>
+              <div class="metric-chip">
+                <strong>1.42× Faster</strong>
+                <span>4 GB GPU Deployment</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">ConvNeXt-Tiny</span>
+              <span class="tag">ONNX Runtime</span>
+              <span class="tag">YOLO26x</span>
+              <span class="tag">YuNet + SFace</span>
+              <span class="tag">FastAPI</span>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-modal="screenguard">Inspect Benchmarks &amp; Design →</button>
+              <span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);">Private Repo (NDA)</span>
+            </div>
+          </article>
+
+          <!-- 3. 3D Thoracic CT Radiogenomics (Public FYP) -->
+          <article class="case-card" data-id="nsclc" data-category="medical cv">
+            <div class="card-top">
+              <span class="badge badge-oss">Open Source · GitHub</span>
+              <span class="badge badge-cat">3D Medical AI</span>
+            </div>
+            <h3 class="card-title">3D Lung Cancer CT Analysis &amp; Clinical Survival Pipeline</h3>
+            <p class="card-org">Iqra University · PyTorch · nnU-Net · MONAI · PyRadiomics · Docker</p>
+            <p class="card-desc">
+              End-to-end 3D CT survival pipeline (DICOM → 1 mm³ NIfTI → Docker <strong>nnU-Net</strong> → <code>128³</code> tumor + 5 mm peritumoral shell) reaching <strong>0.811 C-Index</strong> with Dual-Stream 3D ResNet-18. Performed a forensic Dec 2026 audit exposing target leakage (<code>0.877 → 0.653 DFS / 0.633 OS</code> strict fold-isolated 5-fold CV).
+            </p>
+
+            <div class="plot-box">
+              <img src="assets/survival_curves_resnet3d.png" alt="Dual-Stream 3D ResNet-18 Kaplan-Meier Survival Stratification Curve" loading="lazy" />
+              <div class="plot-caption">Verified Kaplan–Meier Stratification · Dual-Stream 3D ResNet-18 (0.811 Val C-Index · log-rank p = 0.0159)</div>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-chip">
+                <strong>0.811 C-Index</strong>
+                <span>+0.022 from 5 mm Ring</span>
+              </div>
+              <div class="metric-chip">
+                <strong>0.653 / 0.633</strong>
+                <span>Audited 5-Fold DFS / OS</span>
+              </div>
+              <div class="metric-chip">
+                <strong>N = 211 → 148</strong>
+                <span>37 nnU-Net Masks QA'd</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">3D ResNet-18</span>
+              <span class="tag">nnU-Net (Docker)</span>
+              <span class="tag">MONAI</span>
+              <span class="tag">PyRadiomics</span>
+              <span class="tag">ITK-SNAP</span>
+              <span class="tag">FastAPI</span>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-modal="nsclc">Inspect Audit &amp; Tables →</button>
+              <a class="btn btn-primary btn-sm" href="https://github.com/waleediqra193-rgb/fypnew" target="_blank" rel="noopener">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <!-- 4. RTSP Traffic Classification & Dataset Audit -->
+          <article class="case-card" data-id="traffic" data-category="cv mlops">
+            <div class="card-top">
+              <span class="badge badge-nda">NDA-Safe Case Study · Clickmaster</span>
+              <span class="badge badge-cat">Production CV</span>
+            </div>
+            <h3 class="card-title">Live RTSP Traffic &amp; Vehicle Monitoring System</h3>
+            <p class="card-org">Clickmaster · DINOv2-ViT-L/14 · CUDA Streams · OpenCV · PyTorch</p>
+            <p class="card-desc">
+              Audited <strong>93,187 traffic images</strong> (<strong>238,840</strong> 9-class vehicle crops across <strong>93,090 unique physical scenes</strong>) to enforce <strong>0% cross-split physical-scene leakage</strong>, then built stream-local asynchronous CUDA-stream inference to run fine-tuned <strong>DINOv2-ViT-L/14</strong> smoothly over live RTSP feeds.
+            </p>
+
+            <div class="diagram-box" aria-label="RTSP Traffic Classification & Async CUDA Diagram">
+              <svg viewBox="0 0 640 164" xmlns="http://www.w3.org/2000/svg" role="img">
+                <defs>
+                  <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-arrow)" />
+                  </marker>
+                </defs>
+                <rect x="10" y="34" width="136" height="72" rx="9" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="78" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">93,187 Images</text>
+                <text x="78" y="77" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">238,840 9-Class Crops</text>
+                <text x="78" y="93" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">93,090 Unique Scenes</text>
+
+                <rect x="170" y="34" width="138" height="72" rx="9" fill="var(--svg-node-accent)" stroke="var(--svg-stroke-accent)" stroke-width="1.5" />
+                <text x="239" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Scene-Group Audit</text>
+                <text x="239" y="77" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="9.5">0% Split Leakage</text>
+                <text x="239" y="93" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Zero Duplicate Scenes</text>
+
+                <rect x="332" y="34" width="142" height="72" rx="9" fill="var(--svg-node-accent)" stroke="var(--svg-stroke-accent)" stroke-width="1.5" />
+                <text x="403" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">DINOv2-ViT-L/14</text>
+                <text x="403" y="77" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">Fine-Tuned Classifier</text>
+                <text x="403" y="93" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">9 Vehicle Categories</text>
+
+                <rect x="498" y="34" width="132" height="72" rx="9" fill="var(--svg-node-green)" stroke="var(--svg-stroke-green)" stroke-width="1.5" />
+                <text x="564" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Async CUDA</text>
+                <text x="564" y="77" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">Stream-Local Queues</text>
+                <text x="564" y="93" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Live RTSP Feeds</text>
+
+                <line x1="146" y1="70" x2="168" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr4)" />
+                <line x1="308" y1="70" x2="330" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr4)" />
+                <line x1="474" y1="70" x2="496" y2="70" stroke="var(--svg-arrow)" stroke-width="1.6" marker-end="url(#arr4)" />
+
+                <text x="320" y="146" text-anchor="middle" fill="var(--svg-subtext)" font-family="JetBrains Mono, monospace" font-size="9.2">
+                  Overlapped OpenCV frame decode + pinned-memory H2D transfer + async PyTorch CUDA stream execution
+                </text>
+              </svg>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-chip">
+                <strong>238,840</strong>
+                <span>Audited Vehicle Crops</span>
+              </div>
+              <div class="metric-chip">
+                <strong>0% Leakage</strong>
+                <span>93,090 Unique Scenes</span>
+              </div>
+              <div class="metric-chip">
+                <strong>DINOv2-L/14</strong>
+                <span>Async CUDA Streams</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">DINOv2-ViT-L/14</span>
+              <span class="tag">CUDA Streams</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">RTSP</span>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-modal="traffic">Inspect Audit &amp; Design →</button>
+              <span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);">Private Repo (NDA)</span>
+            </div>
+          </article>
+
+          <!-- 5. Factory Compliance & Alert Escalation System -->
+          <article class="case-card" data-id="factory" data-category="cv mlops">
+            <div class="card-top">
+              <span class="badge badge-oss">Open Source · GitHub</span>
+              <span class="badge badge-cat">Applied AI &amp; MLOps</span>
+            </div>
+            <h3 class="card-title">Factory Compliance &amp; Alert Escalation System</h3>
+            <p class="card-org">End-to-End Automated Policy-to-Vision Pipeline · Python · OpenCV · SQLite · Streamlit</p>
+            <p class="card-desc">
+              Built a 5-module automated factory safety system that parses unstructured regulatory manuals into structured JSON rules, detects behavioral violations across video feeds, classifies risk tiers (<code>LOW → CRITICAL</code>), escalates alerts, and serves an immutable SQLite audit trail in a live Streamlit operations dashboard.
+            </p>
+
+            <div class="diagram-box" aria-label="Factory Compliance 5-Module Architecture">
+              <svg viewBox="0 0 640 148" xmlns="http://www.w3.org/2000/svg" role="img">
+                <defs>
+                  <marker id="arr5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-arrow)" />
+                  </marker>
+                </defs>
+                <rect x="8" y="34" width="110" height="68" rx="8" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="63" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">1. NLP Parser</text>
+                <text x="63" y="76" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Policy Manual →</text>
+                <text x="63" y="90" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">JSON Rule Schema</text>
+
+                <rect x="136" y="34" width="112" height="68" rx="8" fill="var(--svg-node-accent)" stroke="var(--svg-stroke-accent)" stroke-width="1.4" />
+                <text x="192" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">2. Det Engine</text>
+                <text x="192" y="76" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Factory Video</text>
+                <text x="192" y="90" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">4 Hazard Domains</text>
+
+                <rect x="266" y="34" width="112" height="68" rx="8" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="322" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3. Severity</text>
+                <text x="322" y="76" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">LOW / MEDIUM</text>
+                <text x="322" y="90" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">HIGH / CRITICAL</text>
+
+                <rect x="396" y="34" width="108" height="68" rx="8" fill="var(--svg-node)" stroke="var(--svg-stroke)" stroke-width="1.4" />
+                <text x="450" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">4. Router</text>
+                <text x="450" y="76" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Real-Time Queue</text>
+                <text x="450" y="90" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">SQLite Audit Log</text>
+
+                <rect x="522" y="34" width="110" height="68" rx="8" fill="var(--svg-node-green)" stroke="var(--svg-stroke-green)" stroke-width="1.5" />
+                <text x="577" y="59" text-anchor="middle" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">5. Ops UI</text>
+                <text x="577" y="76" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Streamlit Live</text>
+                <text x="577" y="90" text-anchor="middle" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9">Timeline + CSV</text>
+
+                <line x1="118" y1="68" x2="134" y2="68" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr5)" />
+                <line x1="248" y1="68" x2="264" y2="68" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr5)" />
+                <line x1="378" y1="68" x2="394" y2="68" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr5)" />
+                <line x1="504" y1="68" x2="520" y2="68" stroke="var(--svg-arrow)" stroke-width="1.5" marker-end="url(#arr5)" />
+
+                <text x="320" y="130" text-anchor="middle" fill="var(--svg-subtext)" font-family="JetBrains Mono, monospace" font-size="9.2">
+                  Safe Walkway (HIGH) · Unauthorized Intervention (CRITICAL) · Opened Panel (LOW) · Forklift Overload (CRITICAL)
+                </text>
+              </svg>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-chip">
+                <strong>5 Modules</strong>
+                <span>Decoupled Pipeline</span>
+              </div>
+              <div class="metric-chip">
+                <strong>4 Tiers</strong>
+                <span>Policy-Driven Risk</span>
+              </div>
+              <div class="metric-chip">
+                <strong>SQLite + UI</strong>
+                <span>Immutable Audit Trail</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">NLP Parsing</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Streamlit</span>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-modal="factory">Inspect Architecture →</button>
+              <a class="btn btn-primary btn-sm" href="https://github.com/waleediqra193-rgb/intern-Task-" target="_blank" rel="noopener">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <!-- 6. Azure IaC (AZ-104) & Statistical Fraud ML -->
+          <article class="case-card" data-id="cloud_ml" data-category="mlops">
+            <div class="card-top">
+              <span class="badge badge-cat">Cloud IaC &amp; ML Foundations</span>
+              <span class="badge badge-oss">AZ-104 Certified</span>
+            </div>
+            <h3 class="card-title">Fraud Detection, Real-Time Face Localization &amp; Azure IaC (AZ-104)</h3>
+            <p class="card-org">XGBoost · SMOTE · TensorFlow / VGG16 · OpenCV · Microsoft Azure Bicep (AZ-104)</p>
+            <p class="card-desc">
+              End-to-end applied ML &amp; cloud foundations: <strong>Credit Card Fraud Detection</strong> under 0.17% skew (SMOTE + Random Forest/XGBoost), <strong>Real-Time Face Detection &amp; Localization</strong> (custom augmented dataset + VGG16 + OpenCV webcam tracking), and modular <strong>Azure Bicep IaC</strong> backed by <strong>AZ-104</strong> certification.
+            </p>
+
+            <div class="diagram-box" aria-label="Azure Bicep IaC and Fraud ML Tracks">
+              <svg viewBox="0 0 640 148" xmlns="http://www.w3.org/2000/svg" role="img">
+                <!-- Track 1: Azure IaC -->
+                <rect x="12" y="16" width="616" height="50" rx="8" fill="var(--svg-node)" stroke="var(--svg-stroke-accent)" stroke-width="1.4" />
+                <text x="28" y="38" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">CLOUD IaC (AZ-104)</text>
+                <text x="28" y="54" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">Modular Azure Bicep (main.bicep · vm-template · IPASSIGN · RBAC) → Reproducible Cloud Governance</text>
+
+                <!-- Track 2: Imbalanced ML -->
+                <rect x="12" y="80" width="616" height="50" rx="8" fill="var(--svg-node)" stroke="var(--svg-stroke-green)" stroke-width="1.4" />
+                <text x="28" y="102" fill="var(--svg-text)" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">IMBALANCED ML &amp; CV</text>
+                <text x="28" y="118" fill="var(--svg-subtext)" font-family="Inter, sans-serif" font-size="9.5">0.17% Fraud Skew → SMOTE/ADASYN → Stratified XGBoost (PR-AUC)  |  VGG16 Multi-Task Face Localization (IoU/mAP)</text>
+              </svg>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-chip">
+                <strong>AZ-104</strong>
+                <span>Azure Admin Certified</span>
+              </div>
+              <div class="metric-chip">
+                <strong>0.17% Skew</strong>
+                <span>SMOTE + XGBoost</span>
+              </div>
+              <div class="metric-chip">
+                <strong>Bicep IaC</strong>
+                <span>VM · Net · RBAC</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">Microsoft Azure</span>
+              <span class="tag">Bicep / ARM</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">SMOTE / ADASYN</span>
+              <span class="tag">TensorFlow / VGG16</span>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-modal="cloud_ml">Inspect Details →</button>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/waleediqra193-rgb" target="_blank" rel="noopener">GitHub Profile ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Credentials -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Background</div>
+            <h2 class="section-title">Experience, Education &amp; Research</h2>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <div class="timeline-role">Computer Vision Intern</div>
+                <div class="timeline-date">Oct 2026 – Present</div>
+              </div>
+              <div class="timeline-org">Clickmaster · Islamabad, Pakistan · Enterprise &amp; Gov. AI Security (incl. FBR Pakistan)</div>
+              <ul class="timeline-bullets">
+                <li><strong>Multi-Camera Security Tracking &amp; Person Re-ID:</strong> Eliminated 39/39 cross-room identity merges with camera layout rules, per-camera feature memory, and a self-supervised ViT backbone (<code>120 FPS</code>, <code>8.7 ms/crop</code>, 14-test regression suite).</li>
+                <li><strong>Screen Security &amp; Activity Classification SDK (ONNX):</strong> Trained dual-branch ConvNeXt-Tiny + human body pose fusion (<code>0.915</code> ROC-AUC), exported to ONNX Runtime (<code>4.77×10⁻⁷</code> max diff) for a <code>~40% (1.42×)</code> speedup on 4 GB GPUs inside FastAPI + YOLO + face tracking.</li>
+                <li><strong>Live RTSP Traffic &amp; Vehicle Monitoring:</strong> Audited 93,187 images (238,840 crops) by grouping physical camera locations for 0% scene leakage, and implemented async CUDA streams for fine-tuned DINOv2 over live RTSP feeds without dropping frames.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <div class="timeline-role">Undergraduate &amp; Independent Medical AI Researcher</div>
+                <div class="timeline-date">Dec 2024 – Present</div>
+              </div>
+              <div class="timeline-org">Iqra University · Supervisor: Mr. Usama Khan</div>
+              <ul class="timeline-bullets">
+                <li>Built end-to-end 3D NSCLC CT survival pipeline (DICOM → 1 mm³ NIfTI → Docker nnU-Net → 128³ Dual-Stream 3D ResNet-18, <code>0.811</code> C-Index, <code>+0.022</code> 5 mm peritumoral shell gain).</li>
+                <li>Conducted post-graduation leakage audit (Dec 2026), fixing target leakage and rebuilding strict fold-isolated 5-fold bootstrap CV (<code>0.653</code> DFS / <code>0.633</code> OS) across 148 multimodal cases.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="cred-stack">
+            <div class="cred-card">
+              <div class="cred-meta">Feb 2022 – Dec 2025 · CGPA 3.52 / 4.00 · HEC Attested</div>
+              <h3>B.S. in Artificial Intelligence (BSAI)</h3>
+              <p><strong>Iqra University, H-9 Campus, Islamabad</strong> (141 Credit Hours). Senior Thesis Grade: <strong>A</strong>. Core coursework in Deep Learning, Computer Vision, Image Processing, NLP, RL, Robotics AI, and Parallel &amp; Distributed Computing.</p>
+            </div>
+
+            <div class="cred-card">
+              <div class="cred-meta">Manuscript in Preparation · 2026</div>
+              <h3>Research Publication</h3>
+              <p>Abbasi, W. Y., Samad, A., &amp; Khan, U. (2026). <em>“Multimodal Radiogenomic Fusion and Clinical NLP Integration for Predicting Prognosis and Progression in NSCLC.”</em> 18-page manuscript under final preprint preparation.</p>
+            </div>
+
+            <div class="cred-card">
+              <div class="cred-meta">Verified Credentials &amp; Languages · 2026</div>
+              <h3>Certifications &amp; Languages</h3>
+              <p><strong>Microsoft Certified:</strong> Azure Administrator Associate (<strong>AZ-104</strong>, Sep 2026) — Cloud infrastructure, deployment, networking &amp; security.<br />
+                 <strong>Languages:</strong> English (Fluent, <strong>IELTS Academic 7.0</strong>, CEFR C1) · Urdu (Native).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack Matrix -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Capabilities</div>
+            <h2 class="section-title">Technical Stack</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Deep Learning &amp; Vision</h3>
+            <div class="tech-tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">Ultralytics YOLO</span>
+              <span class="tag">DINOv2</span>
+              <span class="tag">TransReID-SSL</span>
+              <span class="tag">ConvNeXt</span>
+              <span class="tag">3D ResNet</span>
+              <span class="tag">ByteTrack</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">YuNet / SFace</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Inference &amp; MLOps</h3>
+            <div class="tech-tags">
+              <span class="tag">ONNX Runtime</span>
+              <span class="tag">TensorRT</span>
+              <span class="tag">CUDA Streams</span>
+              <span class="tag">NVDEC / FFmpeg</span>
+              <span class="tag">RTSP Pipelines</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Linux / Bash</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Medical AI &amp; Survival ML</h3>
+            <div class="tech-tags">
+              <span class="tag">nnU-Net</span>
+              <span class="tag">MONAI</span>
+              <span class="tag">PyRadiomics</span>
+              <span class="tag">SimpleITK</span>
+              <span class="tag">Nibabel</span>
+              <span class="tag">ITK-SNAP</span>
+              <span class="tag">lifelines</span>
+              <span class="tag">scikit-survival</span>
+              <span class="tag">XGBoost / CatBoost</span>
+              <span class="tag">SHAP</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Languages &amp; Cloud</h3>
+            <div class="tech-tags">
+              <span class="tag">Python</span>
+              <span class="tag">C++</span>
+              <span class="tag">SQL / SQLite</span>
+              <span class="tag">Bash</span>
+              <span class="tag">Microsoft Azure</span>
+              <span class="tag">AZ-104</span>
+              <span class="tag">Azure Bicep IaC</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <h2>Ready to Ship Real-Time Vision &amp; AI Systems</h2>
+            <p>Open to Computer Vision, Applied AI, and ML Engineering roles. Happy to walk through architecture decisions, leakage audits, and live demos.</p>
+          </div>
+          <div class="contact-actions no-print">
+            <a class="btn btn-primary" href="mailto:waleedabbasi193@gmail.com">Email Me</a>
+            <button class="btn btn-secondary" type="button" data-copy-email>Copy Email</button>
+            <a class="btn btn-secondary" href="https://linkedin.com/in/waleed-yasir" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-secondary" href="https://github.com/waleediqra193-rgb" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-secondary" href="assets/Waleed_Yasir_Abbasi_Professional_CV.pdf" download>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Waleed Yasir Abbasi · Computer Vision &amp; AI Systems Engineer</span>
+      <span>waleedabbasi193@gmail.com · +92-343-2506669 · Islamabad, Pakistan</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="caseModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalBody">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div id="modalBody" style="width:100%;"></div>
+        <button id="modalClose" class="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
