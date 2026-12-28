@@ -81,6 +81,116 @@ button {
   padding: 0 36px;
 }
 
+/* Scroll Progress Glacier Hairline */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--ink-3), var(--accent));
+  z-index: 90;
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+/* Igloo-Style Scroll Reveal & Stagger Motion */
+.hero-stagger {
+  opacity: 0;
+  transform: translateY(22px);
+  animation: iglooRise 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.hero-stagger:nth-child(1) { animation-delay: 0.06s; }
+.hero-stagger:nth-child(2) { animation-delay: 0.16s; }
+.hero-stagger:nth-child(3) { animation-delay: 0.26s; }
+.hero-stagger:nth-child(4) { animation-delay: 0.34s; }
+.hero-aside.hero-stagger { animation-delay: 0.24s; }
+.metrics-strip.hero-stagger { animation-delay: 0.42s; }
+
+@keyframes iglooRise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Frosted Glass Specular Cursor Sheen */
+.glass-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.65),
+    rgba(36, 71, 117, 0.05) 40%,
+    transparent 70%
+  );
+  transition: opacity 0.35s var(--ease);
+}
+
+.glass-sheen:hover::after {
+  opacity: 1;
+}
+
+/* Live SVG Signal Flow Pulse */
+.flow-line {
+  stroke-dasharray: 4 3;
+  animation: svgFlow 1.6s linear infinite;
+}
+
+@keyframes svgFlow {
+  from { stroke-dashoffset: 14; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Active Nav Highlight */
+.top-nav a.active {
+  color: var(--ink);
+  position: relative;
+}
+
+.top-nav a.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1.5px;
+  background: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-stagger,
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .flow-line {
+    stroke-dasharray: none !important;
+    animation: none !important;
+  }
+}
+
 /* ==========================================================================
    Minimal Architectural Header
    ========================================================================== */
@@ -1042,6 +1152,7 @@ button {
   }
 
   .top-bar,
+  .scroll-progress,
   .filter-tabs,
   .hero-actions,
   .work-actions,
@@ -1051,6 +1162,19 @@ button {
   #glacierCanvas,
   #footerCanvas {
     display: none !important;
+  }
+
+  .hero-stagger,
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .flow-line {
+    stroke-dasharray: none !important;
+    animation: none !important;
   }
 
   .print-only {
